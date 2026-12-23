@@ -1,0 +1,67 @@
+
+/* FANFICTIONARY — MAIN STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6f2;
+    color: #292626;
+}
+
+header {
+    background: #6b405d;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 10px;
+    opacity: 0.85;
+}
+
+main {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+main h2 {
+    margin-bottom: 15px;
+}
+
+main p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6b405d;
+    border: 1px solid #6b405d;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #6b405d;
+    color: white;
+}
